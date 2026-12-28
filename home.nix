@@ -34,20 +34,11 @@
     home-manager.enable = true;
 
     bat.enable = true; # rich cat
-    firefox.enable = true;
-    git = {
-      enable = true;
-      settings = {
-        init.defaultBranch = "main";
-        pull.ff = "only";
-      };
-    };
+    git.enable = true;
     gh.enable = true; # github cli
-    lazygit.enable = true;
     ripgrep.enable = true;
     nushell.enable = true;
     tmux.enable = true;
-    uv.enable = true; # uv python manager
 
     # fzf: fuzzy finder (Ctrl-R history, Ctrl-T files, Alt-C cd)
     fzf = {
@@ -138,7 +129,6 @@
     nodejs
     podman
     pre-commit
-    python313 # note that uv is also installed in 'programs', above
     ruff # python formatter
     shellcheck # tool that checks and lints shell scripts
     shfmt # formats shell scripts; complements shellcheck
