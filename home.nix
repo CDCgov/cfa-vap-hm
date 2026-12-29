@@ -34,7 +34,6 @@
     home-manager.enable = true;
 
     bat.enable = true; # rich cat
-    git.enable = true;
     gh.enable = true; # github cli
     ripgrep.enable = true;
     nushell.enable = true;
